@@ -1,0 +1,13 @@
+{
+  "backend": "analytical",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "seconds": 4.0,
+  "control_dt_s": 0.02,
+  "plant_dt_s": 0.002,
+  "horizon": 12,
+  "identification_seed": 123
+}

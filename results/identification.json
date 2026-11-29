@@ -1,0 +1,26 @@
+{
+  "train_transitions": 1920,
+  "heldout_transitions": 720,
+  "rank": 7,
+  "condition_number": 144.91772841019034,
+  "nominal_velocity_prediction_rmse_rad_s": 0.04898215818278139,
+  "identified_velocity_prediction_rmse_rad_s": 8.570102738568937e-06,
+  "estimated_parameters": [
+    0.29082294086662763,
+    0.07499927110439464,
+    0.03749824358957254,
+    6.86697604167787,
+    1.8393750768823371,
+    0.09000315516390989,
+    0.06001354961569689
+  ],
+  "true_sim_parameters": [
+    0.2908333333333334,
+    0.075,
+    0.0375,
+    6.867,
+    1.839375,
+    0.09,
+    0.06
+  ]
+}

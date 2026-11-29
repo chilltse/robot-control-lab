@@ -1,0 +1,22 @@
+[project]
+name = "robot-control-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nanxuan Xie", email = "Nanxuan.Xie@anu.edu.au" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.7,<4",
+    "numpy>=1.24,<3",
+    "pytest>=7,<10",
+    "scipy>=1.10,<2",
+]
+
+[project.scripts]
+robot-control-lab = "robot_control_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
